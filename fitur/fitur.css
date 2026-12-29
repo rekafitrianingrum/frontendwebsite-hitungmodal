@@ -1,0 +1,9 @@
+body { margin: 0; font-family: Poppins, sans-serif; background: #EDEBFD; color: #17104F; }
+nav { position: sticky; top: 0; display: flex; justify-content: space-between; padding: 16px 20px; background: #fff; }
+a { color: #4527C9; font-weight: 600; text-decoration: none; }
+main { max-width: 620px; margin: auto; padding: 20px; }
+.kotak { background: #fff; border-radius: 20px; padding: 20px; margin-bottom: 16px; }
+label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 12px; }
+input, select, textarea { display: block; box-sizing: border-box; width: 100%; margin-top: 4px; padding: 12px; font: inherit; border: 2px solid #D8D3F8; border-radius: 12px; }
+button { font: inherit; font-weight: 600; cursor: pointer; border: 0; border-radius: 99px; padding: 10px 20px; margin: 4px; background: #4527C9; color: #fff; }
+.baris { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #E5E2FA; }

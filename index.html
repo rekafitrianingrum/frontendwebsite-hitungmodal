@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modalytics</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="s2">
+  <nav id="beranda">
+    <b class="logo">Modalytics</b>
+    <a href="#">Beranda</a>
+    <a href="#fitur">Fitur</a>
+    <a href="#belajar">Belajar</a>
+    <a href="#tentang">Tentang Kami</a>
+    <button type="button" id="btnMasuk" class="link">Masuk</button>
+    <button type="button" id="btnDaftar" class="tombol">Daftar</button>
+    <span id="sapa" hidden></span>
+    <button type="button" id="btnKeluar" class="link" hidden>Keluar</button>
+  </nav>
+
+  <header class="s5">
+    <div class="s6">
+      <h1 class="s7">Modalytics</h1>
+      <div class="s8"><span class="s9">Smart numbers</span> for your business</div>
+      <p class="s10">Simulasi modal usaha yang mudah untuk merencanakan usaha dari sekarang.</p>
+      <a class="b" href="#hitung">Mulai Sekarang</a>
+    </div>
+    <img class="s11" src="hero.png" alt="Pengusaha muda dan petani">
+  </header>
+
+  <section class="s12" id="hitung">
+    <h2 class="s13">Isi sekali, hasil langsung keluar</h2>
+    <div class="s14" id="fields"></div>
+    <div class="s16" aria-live="polite">
+      <div class="s8" id="judul"></div>
+      <div class="s17" id="bersih"></div>
+      <div class="s18" id="donat"><div class="s19"><b class="s20" id="pUntung"></b><span>untukmu</span></div></div>
+      <div id="bagian"></div>
+      <div class="s21" id="balik"></div>
+      <div class="s22">Rincian</div>
+      <div id="rows"></div>
+    </div>
+  </section>
+
+  <section class="s23"><h2 class="s24" id="fitur">Fitur Utama</h2><div class="g" id="utama"></div></section>
+  <section class="s23"><h2 class="s24">Lebih dari Sekadar Simulasi</h2><div class="g" id="lanjut"></div></section>
+
+  <section id="belajar" class="kotak">
+    <h2>Belajar</h2>
+    <details><summary>Apa itu modal awal?</summary><p>Uang untuk beli alat dan perlengkapan.</p></details>
+    <details><summary>Apa itu uang bersih?</summary><p>Uang yang tersisa setelah semua biaya.</p></details>
+  </section>
+  <section id="tentang" class="kotak">
+    <h2>Tentang Kami</h2>
+    <p>Modalytics membantu keluarga dan anak muda menghitung modal sebelum memulai usaha.</p>
+  </section>
+  <footer class="s26">Bersama Modalytics, wujudkan usaha yang lebih terencana!</footer>
+</div>
+
+<dialog id="dlg">
+  <form id="form">
+    <h2 id="dlgJudul"></h2>
+    <label id="lNama">Nama<input id="fNama" type="text"></label>
+    <label>Email<input id="fEmail" type="email" required></label>
+    <label>Kata sandi<input id="fSandi" type="password" minlength="6" required></label>
+    <p id="pesan" role="alert"></p>
+    <button class="tombol">Lanjut</button>
+    <button type="button" id="tutup" class="link">Tutup</button>
+  </form>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
